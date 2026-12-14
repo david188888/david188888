@@ -1,0 +1,34 @@
+name: Update GitHub Activity Cards
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate editorial activity SVGs
+        run: python3 scripts/generate_activity.py
+
+      - name: Commit updated cards if changed
+        run: |
+          if git diff --quiet assets/; then
+            echo "No changes to activity cards."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-activity-light.svg assets/github-activity-dark.svg
+          git commit -m "chore: update GitHub activity cards"
+          git push
