@@ -13,12 +13,12 @@
 
   <!-- Column 1: Overview -->
   <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#64748b">ACTIVITY · 1Y</text>
-  <text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#0f172a">246</text>
+  <text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#0f172a">247</text>
   <text x="87" y="67" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#64748b">commits</text>
   <line x1="28" y1="84" x2="244" y2="84" stroke="#e2e8f0" stroke-width="1" />
 
   <text x="28" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">Pull Requests</text>
-  <text x="28" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">118</text>
+  <text x="28" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">143</text>
 
   <text x="142" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">Stars</text>
   <text x="142" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">34</text>
@@ -54,10 +54,10 @@
   <!-- Column 3: Language Mix -->
   <text x="608" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#64748b">LANGUAGE MIX</text>
   <g clip-path="url(#langBarClip-light)">
-    <rect x="608.00" y="48.0" width="112.75" height="8.0" fill="#00356b" />
-    <rect x="720.75" y="48.0" width="32.66" height="8.0" fill="#2b6cb0" />
-    <rect x="753.41" y="48.0" width="27.54" height="8.0" fill="#b45309" />
-    <rect x="780.95" y="48.0" width="20.01" height="8.0" fill="#0f766e" />
+    <rect x="608.00" y="48.0" width="112.73" height="8.0" fill="#00356b" />
+    <rect x="720.73" y="48.0" width="32.64" height="8.0" fill="#2b6cb0" />
+    <rect x="753.37" y="48.0" width="27.54" height="8.0" fill="#b45309" />
+    <rect x="780.91" y="48.0" width="20.05" height="8.0" fill="#0f766e" />
     <rect x="800.96" y="48.0" width="11.04" height="8.0" fill="#94a3b8" />
   </g>
   <circle cx="612" cy="74.8" r="3.2" fill="#00356b" />
